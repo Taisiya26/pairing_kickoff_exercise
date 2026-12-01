@@ -23,11 +23,11 @@ Order is kept: names appear in the same order they were given.
 ## 2 function signature
 ```python
 # Parameters:
-# - 
+# - names
 # Return type:
-# - 
+# - string 
 # Side Effects:
-# - 
+# - adding three or more names of participants 
 def your_function():
     pass
 ```
@@ -35,8 +35,8 @@ def your_function():
 ## 3 examples
 ```python
 # scenario 1
-
+empy string 
 # scenario 2
-
+one string 
 # scenario 3
-```
+``` multiple strings 
