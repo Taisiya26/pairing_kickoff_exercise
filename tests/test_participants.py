@@ -1,12 +1,12 @@
 from lib.participants  import participants
 
 def test_return_one_participant():
-    actual = "Bart"
+    actual = participants(["Bart"])
     expected = "Bart"
     assert actual == expected
 
 def test_return_empty_string():
-    actual = ""
+    actual = participants("")
     expected = ""
     assert actual == expected
 
