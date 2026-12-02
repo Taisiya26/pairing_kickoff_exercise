@@ -6,7 +6,7 @@ def test_return_one_participant():
     assert actual == expected
 
 def test_return_empty_string():
-    actual = participants("")
+    actual = participants([])
     expected = ""
     assert actual == expected
 
